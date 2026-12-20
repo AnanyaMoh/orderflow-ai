@@ -1,0 +1,63 @@
+{
+  "test_emails": 450,
+  "intent": {
+    "pytorch": {
+      "accuracy": 0.9822,
+      "macro_f1": 0.9823
+    },
+    "tfidf_logreg_baseline": {
+      "accuracy": 0.9756,
+      "macro_f1": 0.9755
+    },
+    "confusion_matrix": {
+      "labels": [
+        "new_order",
+        "order_change",
+        "cancellation",
+        "quote_request"
+      ],
+      "matrix": [
+        [
+          112,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          106,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          114,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          110
+        ]
+      ]
+    }
+  },
+  "extraction": {
+    "rules": {
+      "customer": 0.7978,
+      "po_number": 1.0,
+      "delivery_date": 1.0,
+      "items": 1.0,
+      "all_fields_correct": 0.7978
+    }
+  },
+  "end_to_end": {
+    "auto_accept_rate": 0.9022,
+    "auto_accept_accuracy": 0.9901,
+    "sent_to_review": 44,
+    "intent_errors": 8,
+    "intent_errors_sent_to_review": 4
+  }
+}
